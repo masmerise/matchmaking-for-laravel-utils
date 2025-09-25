@@ -1,0 +1,30 @@
+{
+    "name": "masmerise/matchmaking-for-laravel-utils",
+    "description": "Utilities to accelerate development with (Laravel) Matchmaking.",
+    "license": "MIT",
+    "homepage": "https://github.com/masmerise/matchmaking-for-laravel",
+    "support": {
+        "issues": "https://github.com/masmerise/matchmaking-for-laravel/issues",
+        "source": "https://github.com/masmerise/matchmaking-for-laravel"
+    },
+    "require": {
+        "php": "~8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Masmerise\\Matchmaking\\Utility\\": "src"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Masmerise\\Matchmaking\\Utility\\ServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
